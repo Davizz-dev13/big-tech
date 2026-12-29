@@ -2,7 +2,7 @@ name: Actualizar Big Tech
 
 on:
   schedule:
-    # De lunes a viernes a las 22:15 UTC, tras el cierre de Nueva York (20:00/21:00 UTC según el horario de verano).
+    # De lunes a viernes a las 22:15 UTC. Hora fija: queda 1 h 15 min después del cierre de Nueva York en invierno y 2 h 15 min en verano.
     - cron: "15 22 * * 1-5"
   workflow_dispatch:
   push:
